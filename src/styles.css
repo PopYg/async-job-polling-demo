@@ -1,0 +1,230 @@
+:root {
+  font-family:
+    "Pretendard",
+    "Noto Sans KR",
+    "Segoe UI",
+    sans-serif;
+  color: #132033;
+  background:
+    radial-gradient(circle at 20% 12%, rgba(114, 167, 247, 0.22), transparent 36%),
+    radial-gradient(circle at 82% 8%, rgba(120, 220, 178, 0.2), transparent 30%),
+    #f5f9ff;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.page {
+  width: min(1100px, 94vw);
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.page-header {
+  margin-bottom: 1rem;
+}
+
+.page-header h1 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.4rem, 2.4vw, 2.05rem);
+}
+
+.page-header p {
+  margin: 0;
+  color: #4b5f79;
+}
+
+.panel {
+  border: 1px solid #d8e4f3;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(22, 47, 86, 0.1);
+  padding: 1rem;
+}
+
+.stack {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.content-grid {
+  margin-top: 0.9rem;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 0.9rem;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #c7d6ea;
+  border-radius: 10px;
+  padding: 0.6rem 0.7rem;
+  font: inherit;
+  background: #fff;
+}
+
+.input:focus {
+  outline: 2px solid #99c3ff;
+  border-color: #5c8ac6;
+}
+
+.muted {
+  margin: 0;
+  color: #586c87;
+}
+
+.tiny {
+  font-size: 0.85rem;
+}
+
+.mono {
+  font-family: "JetBrains Mono", "Consolas", monospace;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.button {
+  border: 1px solid transparent;
+  border-radius: 9px;
+  padding: 0.52rem 0.8rem;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button.primary {
+  background: #2f6fb8;
+  color: #fff;
+}
+
+.button.ghost {
+  background: #f1f7ff;
+  border-color: #adc7e8;
+  color: #294665;
+}
+
+.button.warning {
+  background: #ffe5cf;
+  border-color: #f1b27d;
+  color: #6f3d10;
+}
+
+.error-text {
+  margin: 0;
+  color: #a51f36;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.metric-card {
+  border: 1px solid #e1ebf7;
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+}
+
+.metric-label {
+  margin: 0;
+  color: #627892;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.metric-value {
+  margin: 0.2rem 0 0;
+  color: #14253b;
+  font-weight: 650;
+}
+
+.progress-wrap {
+  margin-top: 0.25rem;
+}
+
+.progress-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: #e8eef7;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3d7fd1, #5db5de);
+  transition: width 220ms ease;
+}
+
+.log-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  max-height: 380px;
+  overflow: auto;
+}
+
+.log-list li {
+  border: 1px solid #e3ecf8;
+  border-radius: 10px;
+  padding: 0.45rem 0.55rem;
+  display: grid;
+  gap: 0.12rem;
+}
+
+.log-info {
+  background: #f8fbff;
+}
+
+.log-warning {
+  background: #fff7ee;
+}
+
+.log-error {
+  background: #fff1f3;
+}
+
+@media (max-width: 940px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
